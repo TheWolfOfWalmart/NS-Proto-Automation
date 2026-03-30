@@ -1,0 +1,11 @@
+node_modules/
+
+# NetSuite credentials — never commit
+.env
+.ns_auth.json
+
+# Live parts data — commit only parts.csv as a blank template
+# parts.csv
+
+# Output files
+results*.xlsx
